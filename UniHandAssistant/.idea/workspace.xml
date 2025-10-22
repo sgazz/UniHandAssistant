@@ -4,22 +4,7 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="eb1ede0d-8c40-4abf-9eee-afe693aabe10" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/dictionaries/project.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/9.0-milestone-1/checksums/checksums.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.0-milestone-1/checksums/checksums.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/9.0-milestone-1/checksums/md5-checksums.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.0-milestone-1/checksums/md5-checksums.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/9.0-milestone-1/checksums/sha1-checksums.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.0-milestone-1/checksums/sha1-checksums.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/app/build.gradle" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/unihandassistant/data/repository/SettingsRepository.kt" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/unihandassistant/data/repository/SettingsRepository.kt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/unihandassistant/ui/activities/MainActivity.kt" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/unihandassistant/ui/activities/MainActivity.kt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/unihandassistant/ui/widgets/RadialMenu.kt" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/unihandassistant/ui/widgets/RadialMenu.kt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/unihandassistant/ui/widgets/SettingsRadialMenu.kt" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/unihandassistant/ui/widgets/SettingsRadialMenu.kt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/unihandassistant/utils/PerformanceOptimizer.kt" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/unihandassistant/utils/PerformanceOptimizer.kt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/test/java/com/unihandassistant/sensors/SensorManagerTest.kt" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/test/java/com/unihandassistant/sensors/SensorManagerTest.kt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/build.gradle" afterDir="false" />
-    </list>
+    <list default="true" id="eb1ede0d-8c40-4abf-9eee-afe693aabe10" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -84,7 +69,7 @@
     "dart.analysis.tool.window.visible": "false",
     "git-widget-placeholder": "feature/ui-improvements",
     "last_opened_file_path": "/Volumes/External2TB/TestTest/UniHandTestOpenSpec/UniHandAssistant",
-    "settings.editor.selected.configurable": "device.mirroring",
+    "settings.editor.selected.configurable": "preferences.lookFeel",
     "show.migrate.to.gradle.popup": "false"
   }
 }]]></component>

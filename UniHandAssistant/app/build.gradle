@@ -3,17 +3,14 @@ plugins {
     id 'org.jetbrains.kotlin.android'
 }
 
-// Učitaj centralizovanu konfiguraciju
-apply from: '../../build-config.gradle'
-
 android {
     namespace 'com.unihandassistant'
-    compileSdk compileSdkVersion
+    compileSdk 34
 
     defaultConfig {
         applicationId "com.unihandassistant"
-        minSdk minSdkVersion
-        targetSdk targetSdkVersion
+        minSdk 24
+        targetSdk 34
         versionCode 1
         versionName "1.0"
 
@@ -43,15 +40,22 @@ android {
 }
 
 dependencies {
-    // Standardne Android dependencies
-    androidDependencies.each { implementation it }
+    implementation 'androidx.core:core-ktx:1.12.0'
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.11.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0'
+    implementation 'androidx.lifecycle:lifecycle-livedata-ktx:2.7.0'
+    implementation 'androidx.activity:activity-ktx:1.8.2'
+    implementation 'androidx.fragment:fragment-ktx:1.6.2'
     
-    // Utility dependencies
-    utilityDependencies.each { implementation it }
+    // Image processing
+    implementation 'com.github.bumptech.glide:glide:4.16.0'
     
-    // Test dependencies
-    testDependencies.each { testImplementation it }
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.mockito:mockito-core:5.5.0'
+    testImplementation 'androidx.arch.core:core-testing:2.2.0'
     
-    // Android test dependencies
-    androidTestDependencies.each { androidTestImplementation it }
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
 }
