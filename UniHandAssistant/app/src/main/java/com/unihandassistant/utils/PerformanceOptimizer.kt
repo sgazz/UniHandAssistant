@@ -12,8 +12,8 @@ object PerformanceOptimizer {
         view.setLayerType(View.LAYER_TYPE_HARDWARE, null)
         
         // Optimize drawing cache
-        view.setDrawingCacheEnabled(true)
-        view.setDrawingCacheQuality(View.DRAWING_CACHE_QUALITY_HIGH)
+        view.isDrawingCacheEnabled = true
+        view.drawingCacheQuality = View.DRAWING_CACHE_QUALITY_HIGH
     }
     
     fun optimizeRadialMenuPerformance(viewGroup: ViewGroup) {
@@ -29,8 +29,8 @@ object PerformanceOptimizer {
         view.setLayerType(View.LAYER_TYPE_HARDWARE, null)
         
         // Optimize drawing
-        view.setDrawingCacheEnabled(true)
-        view.setDrawingCacheQuality(View.DRAWING_CACHE_QUALITY_HIGH)
+        view.isDrawingCacheEnabled = true
+        view.drawingCacheQuality = View.DRAWING_CACHE_QUALITY_HIGH
         
         // Optimize animations
         view.setAnimationCacheEnabled(true)
@@ -38,7 +38,7 @@ object PerformanceOptimizer {
     
     fun optimizeSensorPerformance(settings: Settings) {
         // Adjust sensor sampling rate based on settings
-        val samplingRate = when (settings.sensitivity) {
+        when (settings.sensitivity) {
             Settings.Sensitivity.LOW -> 100L // 10Hz
             Settings.Sensitivity.MEDIUM -> 50L // 20Hz
             Settings.Sensitivity.HIGH -> 25L // 40Hz

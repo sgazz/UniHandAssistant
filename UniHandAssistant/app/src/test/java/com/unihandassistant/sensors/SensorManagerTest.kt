@@ -90,7 +90,7 @@ class SensorManagerTest {
     @Test
     fun `isAvailable should return sensor availability`() {
         // When
-        val isAvailable = sensorManager.isAvailable()
+        sensorManager.isAvailable()
         
         // Then
         // Verify availability check (implementation specific)

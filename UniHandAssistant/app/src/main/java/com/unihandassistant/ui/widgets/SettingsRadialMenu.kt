@@ -27,7 +27,7 @@ class SettingsRadialMenu @JvmOverloads constructor(
     init {
         binding = WidgetSettingsRadialMenuBinding.inflate(LayoutInflater.from(context), this, true)
         setupClickListeners()
-        visibility = View.GONE
+        visibility = GONE
     }
     
     private fun setupClickListeners() {
@@ -57,7 +57,7 @@ class SettingsRadialMenu @JvmOverloads constructor(
     fun show() {
         if (!isVisible) {
             isVisible = true
-            visibility = View.VISIBLE
+            visibility = VISIBLE
             animateIn()
         }
     }
@@ -125,7 +125,7 @@ class SettingsRadialMenu @JvmOverloads constructor(
         animatorSet.start()
         animatorSet.addListener(object : android.animation.AnimatorListenerAdapter() {
             override fun onAnimationEnd(animation: android.animation.Animator) {
-                visibility = View.GONE
+                visibility = GONE
             }
         })
     }

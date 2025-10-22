@@ -17,7 +17,7 @@ class MainActivity : AppCompatActivity() {
     private val galleryLauncher = registerForActivityResult(
         ActivityResultContracts.StartActivityForResult()
     ) { result ->
-        if (result.resultCode == Activity.RESULT_OK) {
+        if (result.resultCode == RESULT_OK) {
             val imageUri = result.data?.getStringExtra("selected_image_uri")
             imageUri?.let { uri ->
                 viewModel.loadImage(uri)
